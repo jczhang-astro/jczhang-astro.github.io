@@ -1,5 +1,7 @@
 ---
 layout: post
+title: NOEMA resolves a molecular filament in central M33
+description: A study accepted by The Astronomical Journal traces a spatial sequence of molecular gas, ionized gas, and young stars in central M33.
 date: 2026-10-27
 inline: true
 related_posts: false

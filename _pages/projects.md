@@ -2,7 +2,7 @@
 layout: page
 title: Research
 permalink: /projects/
-description: Time-domain populations, accreting compact objects, and stellar environments in nearby galaxies.
+description: Jiachang Zhang studies X-ray binaries in nearby galaxies, from the 465-second modulation of M31 UCXB-1 to recurrent flares from M81F4.
 nav: true
 nav_order: 2
 ---
@@ -89,7 +89,7 @@ The analysis combines:
 
 Using approximately 2 Ms of Chandra observations spanning 16 years, we performed a systematic search for periodic X-ray sources in the bulge of M31. We identified seven periodic systems, including four new discoveries, whose eclipses and dips constrain their orbital periods, accretion geometries, and binary configurations ([Zhang, Bao & Li 2024, MNRAS](https://doi.org/10.1093/mnras/stae1002)).
 
-This work also led to the discovery and follow-up study of **M31 UCXB-1**. Its approximately 465-second modulation identifies it as an ultra-compact X-ray binary. Our subsequent study established it as the **first extragalactic ultra-compact X-ray binary** and a candidate **black hole-white dwarf system** ([Ma et al. 2026, The Innovation](https://doi.org/10.1016/j.xinn.2025.101181)). I am the first author of the systematic M31 timing study and a co-first author of the M31 UCXB-1 discovery paper.
+This work also led to the discovery and follow-up study of [**M31 UCXB-1**]({% link _projects/3_m31_ucxb1.md %}). Its approximately 465-second modulation identifies it as an ultra-compact X-ray binary. Our subsequent study established it as the **first extragalactic ultra-compact X-ray binary** and a candidate **black hole-white dwarf system** ([Ma et al. 2026, The Innovation](https://doi.org/10.1016/j.xinn.2025.101181)). I am the first author of the systematic M31 timing study and a co-first author of the M31 UCXB-1 discovery paper.
 
 M31 UCXB-1 demonstrates how systematic timing surveys can reveal rare compact binaries that are difficult to recognize from luminosity or time-integrated spectra alone.
 
@@ -164,7 +164,7 @@ Understanding X-ray-binary populations requires connecting compact sources with 
 
 During an academic visit to the **University of Washington**, I worked with **Prof. Benjamin F. Williams** on ionized gas and related stellar populations in M31 and M33. I also contributed to a multiwavelength study of the nuclear environment in M31 that combined observations with hydrodynamical simulations to revisit its ring-like gas structure ([Li et al. 2025, ApJ](https://doi.org/10.3847/1538-4357/adc103)).
 
-Our NOEMA study of the center of **M33**, **accepted for publication in The Astronomical Journal (AJ)**, resolves a molecular filament and an ordered spatial sequence of molecular gas, ionized gas, and young stars ([Li et al. 2026](https://arxiv.org/abs/2610.35278)). These observations are consistent with gas compression followed by massive star formation.
+Our NOEMA study of the center of **M33**, published in _The Astronomical Journal_, resolves a molecular filament and an ordered spatial sequence of molecular gas, ionized gas, and young stars ([Li et al. 2026, AJ, 172, 320](https://doi.org/10.3847/1538-3881/aeb889)). These observations are consistent with gas compression followed by massive star formation.
 
 I am a co-investigator on the 2024 awarded **WHT/WEAVE** open-time program “How Do Stellar Feedback WEAVE into the ISM: the Unique Case of M31” (PI: Matthew Smith; 4.0 hr awarded). The program will map young star clusters and their surrounding H II regions in M31, using spatially resolved spectroscopy to examine ionized-gas kinematics and the transfer of energy and momentum from stellar feedback to the interstellar medium.
 

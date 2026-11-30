@@ -1,7 +1,13 @@
 ---
 permalink: /robots.txt
 ---
+User-agent: Googlebot
+User-agent: bingbot
+User-agent: OAI-SearchBot
+User-agent: PerplexityBot
+Allow: /
+
 User-agent: *
 Disallow:
 
-Sitemap: {{ site.baseurl | prepend: site.url }}/sitemap.xml
+Sitemap: {{ '/sitemap.xml' | absolute_url }}

@@ -14,7 +14,7 @@ During an academic visit to the **University of Washington**, I worked with **Pr
 
 As part of this work, I contributed to a multiwavelength study of the nuclear environment in M31, combining observations and hydrodynamical simulations to revisit the nature of its ring-like gas structure {% cite li2025ring %}.
 
-I also co-authored **“NOEMA Observations of the Center of M33: A Parsec-scale Molecular Filament and an Ordered Gas-Star-Formation Sequence,” accepted for publication in The Astronomical Journal (AJ)** {% cite li2026noema %}. The study resolves molecular gas in central M33 and finds an ordered distribution of molecular gas, ionized gas, and young stars consistent with compression followed by massive star formation. [Read the paper](https://arxiv.org/abs/2610.35278).
+I also co-authored **“NOEMA Observations of the Center of M33: A Parsec-scale Molecular Filament and an Ordered Gas–Star Formation Sequence,”** published in _The Astronomical Journal_ {% cite li2026noema %}. The study resolves molecular gas in central M33 and finds an ordered distribution of molecular gas, ionized gas, and young stars consistent with compression followed by massive star formation. [Read the paper (AJ, 172, 320)](https://doi.org/10.3847/1538-3881/aeb889).
 
 ## CSST early science
 

@@ -1,6 +1,7 @@
 ---
 layout: about
 title: About
+profile_title: "Jiachang Zhang (张佳畅) | Astrophysics at Nanjing University"
 permalink: /
 subtitle: Time-domain population studies of accreting objects in nearby galaxies
 
@@ -25,7 +26,7 @@ latest_posts:
   enabled: false
 ---
 
-I am an astrophysics PhD candidate at the **School of Astronomy and Space Science, Nanjing University**, supervised by **Prof. Zhiyuan Li**. My research focuses on the demographics, environments, and accretion states of X-ray binaries in nearby galaxies.
+I am Jiachang Zhang (<span lang="zh">{{ site.alternate_name }}</span>), an astrophysics PhD candidate at the **School of Astronomy and Space Science, Nanjing University**, supervised by **Prof. Zhiyuan Li**. My research focuses on the demographics, environments, and accretion states of X-ray binaries in nearby galaxies.
 
 My long-term goal is to build a time-domain population framework for accreting compact objects beyond the Milky Way. This framework combines variability on short and long timescales, spectral behavior, local stellar environments, and rare accretion phenomena to understand how compact-binary populations form and evolve.
 

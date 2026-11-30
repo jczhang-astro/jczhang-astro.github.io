@@ -1,5 +1,7 @@
 ---
 layout: post
+title: Recurrent luminous X-ray flares from M81F4
+description: The Dancing Bonfire reports 21 short X-ray flares from M81F4 and examines how brief increases in accretion could power them.
 date: 2026-11-18
 inline: true
 related_posts: false
