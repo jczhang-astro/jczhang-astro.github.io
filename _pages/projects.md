@@ -127,13 +127,36 @@ M31 UCXB-1 demonstrates how systematic timing surveys can reveal rare compact bi
 </div>
 </section>
 
+<section class="research-theme" markdown="1">
+<div class="research-theme__text" markdown="1">
+
 ### 3. M81F4 and extreme accretion
 
-**M81F4** emerged from the broader timing survey as a persistently luminous X-ray source with recurrent minute-scale flares reaching super-Eddington luminosities. We carried out a systematic investigation with multi-mission archival X-ray data to characterize its long-term behavior and repeated flaring events.
+**M81F4** emerged from our timing survey as a persistently bright X-ray source in M81. We identified **21 flares** in Chandra and XMM-Newton observations spanning more than 15 years. A typical flare lasts about **200 seconds** and peaks at **3 × 10<sup>39</sup> erg s<sup>−1</sup>**. Its hard X-ray spectrum and the absence of detectable cooling during the decay favor a brief increase in accretion.
 
-The persistent and flare emission exhibit similarly hard X-ray spectra. The flares show neither spectral cooling nor an additional thermal component characteristic of classical thermonuclear X-ray bursts, strongly favoring an accretion-driven origin. Our preferred interpretation is a close binary containing a magnetized neutron star, fed through Roche-lobe overflow by an intermediate-mass donor, with the flares arising from instabilities at the disk-magnetosphere boundary.
+In our favored interpretation, gas continues to feed the magnetic poles of a neutron star between flares. Some gas temporarily accumulates at the inner disk edge near the corotation radius. If the edge moves inward, the stored gas can accrete rapidly and power a flare. The observed flare energies require a mean storage rate of roughly **2–20% of the persistent accretion rate**, depending on the recurrence interval adopted.
 
-M81F4 provides a rare observational benchmark for models of unstable accretion onto magnetized neutron stars at extreme mass-accretion rates. Our paper, **“The Dancing Bonfire: An Unusual Persistent X-ray Source in M81 Exhibiting Recurrent Luminous Flares,” has been accepted for publication in The Astrophysical Journal (ApJ)** ([arXiv:2610.23339](https://arxiv.org/abs/2610.23339)).
+[Read the open-access paper (Zhang et al. 2026, ApJ, 1012, 138)](https://doi.org/10.3847/1538-4357/aeb93f) or explore the [M81F4 project page]({% link _projects/1_m81f4.md %}).
+
+</div>
+<div class="research-theme__media">
+<figure class="research-figure research-figure--compact">
+  <a href="{{ '/assets/research/m81f4-accretion-schematic.webp' | relative_url }}">
+    <img
+      src="{{ '/assets/research/m81f4-accretion-schematic.webp' | relative_url }}"
+      alt="Proposed M81F4 binary with a donor feeding a magnetized neutron star through an accretion disk. Insets show gas piling up near corotation and flowing along magnetic field lines into the accretion column."
+      width="1522"
+      height="700"
+      loading="lazy"
+      decoding="async"
+    >
+  </a>
+  <figcaption>
+    <strong>Proposed accretion geometry for M81F4.</strong> Gas can collect near the inner disk edge while accretion continues along the magnetic field lines. Illustration generated with OpenAI and refined by the authors. The accretion geometry follows Campbell (2011).
+  </figcaption>
+</figure>
+</div>
+</section>
 
 ### 4. Stellar environments, ionized gas, and feedback
 
